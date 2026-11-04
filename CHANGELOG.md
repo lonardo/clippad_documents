@@ -18,6 +18,45 @@ Documentation updates that are not tied to a new installer may land here until t
 - 补上命令搜索和洞察匹配使用的封闭 `搜索范围`、`搜索对象` 取值。
 - 说明公开安装页可以提供稳定偶数版和最新试用版。已签名安装包的安装行为没有改变。
 
+## [1.0.0.1016] - 2026-11-04
+
+Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1016
+
+- Fixed Bold and other Ribbon format actions sometimes not being recognized.
+- Fixed clicking the window close button being treated as a Ribbon action.
+- Fixed reopening Settings still bypassing the cache and adding an extra history page.
+- Fixed English mode still showing Chinese for clearing local records, viewing a script, and confirming a write.
+- Improved operation insights to a single Enable operation insights switch, while the diagnostic log and read-status check stay separate.
+- Improved formatting insights so they are judged after you change formatting, instead of scanning the document on a timer.
+- Improved Later, dismiss, and reject so restarting Office still waits out the original quiet period.
+- Improved insights so they appear only for formatting and review actions that match, with fewer mismatched suggestions.
+- Improved the workbench so existing-command choices match the current Office app, and suggestion popups grow to fit their text.
+- Improved the More ribbon group and the search-scope name so they match the real scope, and insight scripts stay collapsed until opened.
+- Added clearing local operation records from the archive. It asks first, and saved commands stay.
+
+- 修复加粗等功能区格式操作有时识别不到的问题。
+- 修复点窗口关闭按钮时被当成功能区操作的问题。
+- 修复再次打开设置页时仍跳过缓存、返回时多出一页历史的问题。
+- 修复英文界面里清理本机记录、查看脚本和确认写入仍显示中文的问题。
+- 优化操作洞察收成一个「启用操作洞察」开关，写诊断日志和查看读取状态仍单独保留。
+- 优化格式洞察改为在你改完格式后再判断，不再定时扫描文档。
+- 优化点稍后、关闭或拒绝洞察后，重启 Office 仍按原来的时间先不重复弹出。
+- 优化洞察只在能对上的格式和修订动作上出现，减少对不上的建议。
+- 优化工作台只列出当前 Office 能用的已有指令，建议弹层按文字高度展开。
+- 优化功能区「更多」分组和搜索范围名称与实际范围一致，洞察脚本默认收起。
+- 新增在档案柜里清理本机操作记录，清理前会先询问，已保存的指令会保留。
+
+### Compatibility / 兼容性
+
+- Windows: desktop Windows with Office 2010 or later, including Microsoft 365 desktop.
+- Office: Word, Excel, PowerPoint.
+- 32/64-bit: both, matching the installed Office bitness.
+
+### Assets / 发布资产
+
+- OfficeAddinSetup.exe
+- SHA256: 0599a310d55d74b5f201b54559bb1b7081ad3c07cf9dc9c381ddab272e2b434d
+
 ## [1.0.0.1015] - 2026-10-27
 
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1015
