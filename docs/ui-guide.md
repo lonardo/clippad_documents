@@ -6,9 +6,9 @@ This guide explains the main user-visible entry points in the Windows desktop Of
 
 ## 1. Ribbon entry and AI Workbench / 功能区入口与 AI 工作台
 
-Open Word, Excel, or PowerPoint and select the `Office AI` / `AI助手` Ribbon tab. The tab groups Smart Suggestions, the behavior archive, Clear Memory, Toolbox, Command Factory, AI Workbench, search, settings, and feedback in one place. Search finds history, local commands, and script-command suggestions for the active Office application. AI Workbench provides a right-side conversation area where the user can describe a bounded task.
+Open Word, Excel, or PowerPoint and select the `Office AI` / `AI助手` Ribbon tab. The tab groups Smart Suggestions, the behavior archive, Toolbox, Command Factory, AI Workbench, search, settings, and feedback in one place. Clear local records lives in the behavior archive and asks before deleting saved habits; saved commands stay. Search covers commands, toolbox items, execution records, smart suggestions, and local memory for the active Office application. Results stay under the search box, and typing stays in that box. AI Workbench provides a right-side conversation area where the user can describe a bounded task. Conversation mode keeps follow-up history, and answers can render as Markdown.
 
-打开 Word、Excel 或 PowerPoint 后进入 `Office AI` / `AI助手` 功能区。该页签集中提供智能建议、档案柜、清理记忆、工具箱、指令工厂、AI 工作台、搜索、设置和反馈。搜索会结合当前 Office 应用查找历史记录、本地命令和脚本命令建议；AI 工作台在右侧提供对话式任务区，用户可以直接描述有边界的任务。
+打开 Word、Excel 或 PowerPoint 后进入 `Office AI` / `AI助手` 功能区。该页签集中提供智能建议、档案柜、工具箱、指令工厂、AI 工作台、搜索、设置和反馈。清理本机记录在档案柜里，会先确认，已保存的指令不会删除。搜索范围包括指令、工具箱、执行记录、智能建议和本机记忆，结果停在搜索框下方，输入仍留在搜索框里。AI 工作台在右侧提供对话式任务区，用户可以直接描述有边界的任务。对话模式保留后续上下文，回答可以按 Markdown 显示。
 
 ![Annotated Office AI Ribbon and AI Workbench](assets/office-plugin-feature-annotations.png)
 
