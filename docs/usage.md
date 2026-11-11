@@ -61,17 +61,17 @@ After install, reopen Office and open the Office AI / AI助手 tab. Typical entr
 
 安装后重新打开 Office，进入 Office AI / AI助手功能区。常见入口：
 
-- **Search / 搜索:** find an existing command and preview or run it without opening the workbench.
+- **Search / 搜索:** find an existing command and preview or run it without opening the workbench. Results stay under the search box, and typing stays in that box.
 - **Command Factory / 指令工厂:** describe a repeatable task, generate Host-first VBS, preview, then save it to the command library.
-- **Toolbar / 工具栏:** one-click run of pinned commands on the same preview/execute path.
-- **AI workbench / AI 工作台:** describe a bounded task with the current document/selection context, preview, apply, and roll back. Saving a successful path as a reusable command is the intended follow-through.
-- **Smart suggestions / 智能建议:** optional prompts after a repeated published scene. A saved command can be recommended only when its header fits the current app and a confirmed `@insightBinding` matches that scene. Accepting it still previews or asks before writing. Production builds may keep this surface off by default.
+- **Toolbar / 工具栏:** a pinned command asks before it runs and does not open the workbench. Cancel leaves the document unchanged. A market-installed command cannot be pinned.
+- **AI workbench / AI 工作台:** describe a bounded task with the current document/selection context, preview, apply, and roll back. Conversation mode keeps follow-up history, and answers can render as Markdown. Saving a successful path as a reusable command is the intended follow-through.
+- **Smart suggestions / 智能建议:** optional prompts after a repeated published scene. A saved command can be recommended only when its header fits the current app and a confirmed `@insightBinding` matches that scene. Confirming it runs that command and does not open a preview first. Settings can turn the popup off; saved commands can still be run by hand. A binding whose script has changed is shown in the archive only and cannot trigger or run.
 
-- **搜索：** 找到已有指令后直接预演或执行，不必打开工作台。
+- **搜索：** 找到已有指令后直接预演或执行，不必打开工作台。结果停在搜索框下方，输入仍留在搜索框里。
 - **指令工厂：** 描述可重复任务，生成 Host-first VBS，预演后保存到指令库。
-- **工具栏：** 已钉指令走同一条预演/执行链。
-- **AI 工作台：** 带当前文档/选区描述有边界的任务，预演、应用、撤销。成功路径应能沉淀为可复用指令。
-- **智能建议：** 重复出现已发布场景后才提示，可忽略。已保存指令只有在头部适合当前应用、并且已确认的 `@insightBinding` 对上该场景时才会被推荐。接受后仍先预演或确认，再写入。生产包可能默认关闭。
+- **工具栏：** 钉选后的指令会先确认再运行，不打开工作台。取消则不改文档。市场安装的指令不能钉到工具栏。
+- **AI 工作台：** 带当前文档/选区描述有边界的任务，预演、应用、撤销。对话模式保留后续上下文，回答可以按 Markdown 显示。成功路径应能沉淀为可复用指令。
+- **智能建议：** 重复出现已发布场景后才提示，可忽略。已保存指令只有在头部适合当前应用、并且已确认的 `@insightBinding` 对上该场景时才会被推荐。确认后直接运行，不再先强制打开预演。设置里可以单独关闭弹出；已保存指令仍可手动运行。脚本已变更的绑定只在档案柜里展示，不能再触发或执行。
 
 The public VBS contract is Host-first. Generate scripts against the Host API JSON in lonardo/clippad_functions; do not guess COM methods.
 

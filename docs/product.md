@@ -1,6 +1,6 @@
 # Product Overview / 产品介绍
 
-Updated / 更新日期: 2026-11-04. Current public client / 当前公开客户端: 1.0.0.1016.
+Updated / 更新日期: 2026-11-12. Current public client / 当前公开客户端: 1.0.0.1017.
 
 ## What OfficeAddin is / OfficeAddin 是什么
 
@@ -30,7 +30,7 @@ For annotated screenshots and step-by-step entry points, see [UI Guide / 带图�
 | AI工作台 / Assistant workbench | Installer and UI surfaces | Preview, apply, and rollback assistant actions. Conversation mode keeps follow-up history and can render Markdown. |
 | Workflow Host | Host dispatcher, orchestration, and Host API | Execute bounded local plans and VBS functions |
 | Preview and rollback | Preview actions, write plans, history manager | Review changes before writing documents |
-| Insight command binding | Confirmed `@insightBinding` in a trusted VBS header | Recommend a saved command after a repeated published scene, then preview or confirm |
+| Insight command binding | Confirmed `@insightBinding` in a trusted VBS header | Recommend a saved command after a repeated published scene. Confirming the card runs that command and does not force a preview open first |
 | Feedback and diagnostics | VbsProxy telemetry/feedback paths | Submit selected diagnostics for support |
 
 Feature availability can vary by Release, Office application, user settings, and account/network state. Release notes are authoritative for a specific build.

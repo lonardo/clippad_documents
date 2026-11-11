@@ -10,13 +10,47 @@ Documentation updates that are not tied to a new installer may land here until t
 
 未绑定新安装包的文档更新可先记在这里，直到下一个签名 Release。
 
-- A confirmed insight declaration is the `@insightBinding` header line in the VBS. `@insightProposal` stays a review comment. Binding index files live in the sibling `Insight Bindings` folder, outside `VBA Script`. `auto` confirmation is rejected. Preview or an explicit confirm still comes before writing.
-- Documented the closed `搜索范围` and `搜索对象` values used by command search and insight matching.
-- Noted that the public install page can offer a stable even build and a latest trial. The signed installer behavior is unchanged.
+## [1.0.0.1017] - 2026-11-12
 
-- 已确认的洞察声明是 VBS 头部的 `@insightBinding`。`@insightProposal` 仍只是待审注释。绑定索引放在 `VBA Script` 同级的 `Insight Bindings` 目录。`auto` 确认会被拒绝。写入前仍要预演或明确确认。
-- 补上命令搜索和洞察匹配使用的封闭 `搜索范围`、`搜索对象` 取值。
-- 说明公开安装页可以提供稳定偶数版和最新试用版。已签名安装包的安装行为没有改变。
+Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1017
+
+- Fixed the archive star map leaving empty margins after the popup is resized.
+- Fixed Word crashing when search prewarm unloaded the add-in.
+- Fixed the workbench sometimes crashing while clearing a live run.
+- Improved a saved command so confirming it from a suggestion runs it directly, without opening a preview first.
+- Improved a binding whose script has changed so the archive only shows it and it cannot trigger or run.
+- Improved settings so insight suggestions can be turned off on their own; saved commands can still be run by hand.
+- Added an archive star map that shows actions, behaviors, and bindings by layer, with wheel zoom, drag, and fit.
+- Added viewing this judgment from an insight and locating that record in the archive.
+- Added replacing, inserting below, copying, or discarding a selection result; a changed selection is not written.
+- Extended the font-size prompt to PowerPoint when the same text tries several sizes; nothing runs automatically.
+- Extended toolbar pinning so a market-installed command cannot be pinned, and a pinned run asks first.
+- Host API v1 still lists the same 126 methods. Write `confirmMode` as `required`. An empty value or `preview_first` is treated as `required`. `auto` is still rejected.
+
+- 修复档案柜星图在窗口拉大后四周留白、不能铺满弹窗的问题。
+- 修复 Word 搜索预热时加载项被卸掉导致崩溃的问题。
+- 修复工作台清理进行中的任务时可能崩溃的问题。
+- 优化已保存指令从建议确认后直接执行，不再先强制打开预演。
+- 优化脚本已变更的绑定只在档案柜里展示，不能再触发或执行。
+- 优化设置里可以单独关闭洞察建议，关闭后不再弹出，已保存指令仍可手动运行。
+- 新增档案柜星图，可按层次查看动作、行为和绑定，并支持滚轮缩放、拖动和适配。
+- 新增从洞察里查看这条判断，并在档案柜里定位到对应记录。
+- 新增选区结果可以替换选区、插到下面、复制或放弃，选区已变化时不会写入。
+- 拓展同一处文字反复改字号时，PowerPoint 也会提示是否停在最后一次，且不会自动改文档。
+- 拓展市场安装的指令不能钉到工具栏，钉选后运行会先确认，取消则不改文档。
+- Host API v1 仍是同样的 126 个方法。绑定请写 `required`。空值或 `preview_first` 会按 `required` 处理。`auto` 仍会被拒绝。
+
+### Compatibility / 兼容性
+
+- Windows: desktop Windows with Office 2010 or later, including Microsoft 365 desktop.
+- Office: Word, Excel, PowerPoint.
+- 32/64-bit: both, matching the installed Office bitness.
+
+### Assets / 发布资产
+
+- OfficeAddinSetup.exe
+- SHA256: 87d0de61ae5f0c3bd87b8a23faaf3955f13b22d3f5157d7fb8a08a2a40b0cefb
+- Signature: Valid (Ningbo Wang)
 
 ## [1.0.0.1016] - 2026-11-04
 
@@ -56,6 +90,7 @@ Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag
 
 - OfficeAddinSetup.exe
 - SHA256: 0599a310d55d74b5f201b54559bb1b7081ad3c07cf9dc9c381ddab272e2b434d
+- Signature: Valid (Ningbo Wang)
 
 ## [1.0.0.1015] - 2026-10-27
 

@@ -74,9 +74,9 @@ Local Office operations can work without an AI request or online account. AI, ac
 
 ## Why was my script not recommended? / 为什么我的脚本没有被洞察推荐？
 
-An insight recommends a saved command only after a published scene repeats in the current app, the script header fits that app, and the script contains a confirmed `@insightBinding` for that scene. `@insightProposal` is only a review comment. An unknown trigger id, `confirmMode` of `auto`, an invalid declaration, or a scene that is guidance-only will not produce a recommendation. No recommendation is a valid result.
+An insight recommends a saved command only after a published scene repeats in the current app, the script header fits that app, and the script contains a confirmed `@insightBinding` for that scene. `@insightProposal` is only a review comment. An unknown trigger id, `confirmMode` of `auto`, an invalid declaration, a binding whose script has changed, or a scene that is guidance-only will not produce a recommendation. Confirming a matching saved command runs it without opening a preview first. Turning off Show insight suggestions stops the popup; saved commands can still be run by hand. No recommendation is a valid result.
 
-洞察只有在当前应用重复出现已发布场景、脚本头部适合该应用、并且脚本里有对上该场景的已确认 `@insightBinding` 时，才会推荐已保存指令。`@insightProposal` 只是待审注释。未知触发编号、`confirmMode` 为 `auto`、无效声明，或仅作提示的场景，都不会产生推荐。没有推荐也是正常结果。
+洞察只有在当前应用重复出现已发布场景、脚本头部适合该应用、并且脚本里有对上该场景的已确认 `@insightBinding` 时，才会推荐已保存指令。`@insightProposal` 只是待审注释。未知触发编号、`confirmMode` 为 `auto`、无效声明、脚本已变更的绑定，或仅作提示的场景，都不会产生推荐。确认一条对上的已保存指令会直接运行，不再先打开预演。关闭「弹出洞察建议」后不再弹出，已保存指令仍可手动运行。没有推荐也是正常结果。
 
 ## VBS and Host / VBS 与 Host
 

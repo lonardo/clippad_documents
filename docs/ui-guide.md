@@ -6,9 +6,9 @@ This guide explains the main user-visible entry points in the Windows desktop Of
 
 ## 1. Ribbon entry and AI Workbench / 功能区入口与 AI 工作台
 
-Open Word, Excel, or PowerPoint and select the `Office AI` / `AI助手` Ribbon tab. The tab groups Smart Suggestions, the behavior archive, Toolbox, Command Factory, AI Workbench, search, settings, and feedback in one place. Clear local records lives in the behavior archive and asks before deleting saved habits; saved commands stay. Search covers commands, toolbox items, execution records, smart suggestions, and local memory for the active Office application. Results stay under the search box, and typing stays in that box. AI Workbench provides a right-side conversation area where the user can describe a bounded task. Conversation mode keeps follow-up history, and answers can render as Markdown.
+Open Word, Excel, or PowerPoint and select the `Office AI` / `AI助手` Ribbon tab. The tab groups Smart Suggestions, the behavior archive, Toolbox, Command Factory, AI Workbench, search, settings, and feedback in one place. Clear local records lives in the behavior archive and asks before deleting saved habits; saved commands stay. Search covers commands, toolbox items, execution records, smart suggestions, and local memory for the active Office application. Results stay under the search box, and typing stays in that box. AI Workbench provides a right-side conversation area where the user can describe a bounded task. Conversation mode keeps follow-up history, and answers can render as Markdown. A selection result can replace the selection, be inserted below, be copied, or be discarded. A changed selection is not written.
 
-打开 Word、Excel 或 PowerPoint 后进入 `Office AI` / `AI助手` 功能区。该页签集中提供智能建议、档案柜、工具箱、指令工厂、AI 工作台、搜索、设置和反馈。清理本机记录在档案柜里，会先确认，已保存的指令不会删除。搜索范围包括指令、工具箱、执行记录、智能建议和本机记忆，结果停在搜索框下方，输入仍留在搜索框里。AI 工作台在右侧提供对话式任务区，用户可以直接描述有边界的任务。对话模式保留后续上下文，回答可以按 Markdown 显示。
+打开 Word、Excel 或 PowerPoint 后进入 `Office AI` / `AI助手` 功能区。该页签集中提供智能建议、档案柜、工具箱、指令工厂、AI 工作台、搜索、设置和反馈。清理本机记录在档案柜里，会先确认，已保存的指令不会删除。搜索范围包括指令、工具箱、执行记录、智能建议和本机记忆，结果停在搜索框下方，输入仍留在搜索框里。AI 工作台在右侧提供对话式任务区，用户可以直接描述有边界的任务。对话模式保留后续上下文，回答可以按 Markdown 显示。选区结果可以替换选区、插到下面、复制或放弃；选区已变化时不会写入。
 
 ![Annotated Office AI Ribbon and AI Workbench](assets/office-plugin-feature-annotations.png)
 
@@ -22,9 +22,9 @@ Recommended flow / 推荐流程：
 
 ## 2. Smart Suggestions and behavior graph / 智能建议与行为图谱
 
-Smart Suggestions are optional assistance. The insight window summarizes the current behavior archive, recent operation patterns, time-range filters, and related paths. When a repeated published scene matches a saved command, the card can recommend that VBS. The match uses the confirmed `@insightBinding` line in the script header. The user can inspect the behavior graph, accept a suggestion, add requirements, postpone it, or mark it as unsuitable. Accepting a recommendation opens a preview or an explicit confirm. It is not an unattended write.
+Smart Suggestions are optional assistance. The insight window summarizes the current behavior archive, recent operation patterns, time-range filters, and related paths. When a repeated published scene matches a saved command, the card can recommend that VBS. The match uses the confirmed `@insightBinding` line in the script header. The user can inspect the behavior graph or the archive star map, accept a suggestion, add requirements, postpone it, or mark it as unsuitable. The star map shows actions, behaviors, and bindings by layer, and supports wheel zoom, drag, and fit. It fills the popup when the window is resized. From an insight, View this judgment locates the matching record in the archive. Confirming a saved command runs that command and does not force a preview open. It does not run before confirmation. A binding whose script has changed stays visible in the archive and cannot trigger or run.
 
-智能建议是可选帮助。洞察窗口会展示当前行为档案、近期操作模式、时间范围和关联路径。重复出现的已发布场景如果对上已保存指令，卡片可以推荐那条 VBS。匹配使用脚本头部里已确认的 `@insightBinding`。用户可以查看行为图谱、接受建议、补充要求、稍后处理或标记为不合适。接受推荐会打开预演或明确确认，不是无人值守写入。
+智能建议是可选帮助。洞察窗口会展示当前行为档案、近期操作模式、时间范围和关联路径。重复出现的已发布场景如果对上已保存指令，卡片可以推荐那条 VBS。匹配使用脚本头部里已确认的 `@insightBinding`。用户可以查看行为图谱或档案柜星图、接受建议、补充要求、稍后处理或标记为不合适。星图按层次显示动作、行为和绑定，支持滚轮缩放、拖动和适配，窗口拉大后会铺满弹窗。洞察里可以查看这条判断，并在档案柜里定位到对应记录。确认已保存指令后直接运行，不再强制先打开预演；确认前不会自己运行。脚本已变更的绑定只在档案柜里展示，不能再触发或执行。
 
 ![Annotated Smart Suggestions and behavior graph](assets/insights-behavior-graph-annotations.png)
 
@@ -32,9 +32,9 @@ Figure 2. Smart Suggestions, behavior archive, behavior graph, and feedback. / �
 
 ## 3. Command Factory and custom toolbar / 指令工厂与自定义工具栏
 
-Command Factory turns a repeatable manual process into a named Office command. The left side contains the command library and categories; the right side contains the task description and generation fields. Select the applicable Office applications, describe one clear goal, complete missing information, and use test or preview before saving. Frequently used commands can be placed in the custom toolbar. Toolbox also exposes common actions such as export-plan preflight, formatting, and batch backup.
+Command Factory turns a repeatable manual process into a named Office command. The left side contains the command library and categories; the right side contains the task description and generation fields. Select the applicable Office applications, describe one clear goal, complete missing information, and use test or preview before saving. Frequently used commands can be placed in the custom toolbar. A market-installed command cannot be pinned. A pinned command asks before it runs; cancel leaves the document unchanged. Toolbox also exposes common actions such as export-plan preflight, formatting, and batch backup.
 
-指令工厂用于把可重复的手工流程沉淀为命名的 Office 指令。左侧是指令库和分类，右侧是任务描述及生成字段。用户选择适用的 Office 应用，写清一个明确目标，根据提示补全信息，并在保存前进行测试或预览。高频指令可以固定到自定义工具栏；工具箱还提供导出计划预检、排版和批量备份等常用动作。
+指令工厂用于把可重复的手工流程沉淀为命名的 Office 指令。左侧是指令库和分类，右侧是任务描述及生成字段。用户选择适用的 Office 应用，写清一个明确目标，根据提示补全信息，并在保存前进行测试或预览。高频指令可以固定到自定义工具栏。市场安装的指令不能钉到工具栏。钉选后的指令会先确认再运行，取消则不改文档。工具箱还提供导出计划预检、排版和批量备份等常用动作。
 
 ![Annotated Command Factory and custom toolbar](assets/command-editor-toolbar-annotations.png)
 
@@ -62,9 +62,9 @@ Figure 5. AIGEN formula entry, natural-language task, and data range. / 图 5：
 
 ## 6. Settings and diagnostics / 设置与诊断
 
-Open Settings to manage language, command defaults, custom toolbar display, search entry and result density, AI service routing, Smart Suggestions, privacy, diagnostics, message center, and About information. The settings window separates user preferences from task execution. Changing a preference does not itself modify the active document. Use `Restore recommended` when you need to undo personalized settings.
+Open Settings to manage language, command defaults, custom toolbar display, search entry and result density, AI service routing, Smart Suggestions, privacy, diagnostics, message center, and About information. Show insight suggestions can be turned off on its own. Saved commands can still be run by hand. The settings window separates user preferences from task execution. Changing a preference does not itself modify the active document. Use `Restore recommended` when you need to undo personalized settings.
 
-打开设置界面可以管理显示语言、指令默认行为、自定义工具栏显示方式、搜索入口和结果密度、AI 服务路由、智能建议、隐私、诊断、消息中心和关于信息。设置窗口把用户偏好与任务执行分开，修改偏好本身不会修改当前文档；需要撤销个性化设置时可以使用“恢复推荐”。
+打开设置界面可以管理显示语言、指令默认行为、自定义工具栏显示方式、搜索入口和结果密度、AI 服务路由、智能建议、隐私、诊断、消息中心和关于信息。可以单独关闭「弹出洞察建议」，关闭后不再弹出，已保存指令仍可手动运行。设置窗口把用户偏好与任务执行分开，修改偏好本身不会修改当前文档；需要撤销个性化设置时可以使用“恢复推荐”。
 
 ![Annotated Settings interface](assets/settings-interface-annotations.png)
 

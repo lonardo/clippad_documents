@@ -59,9 +59,9 @@ Every generated public function should:
 - avoid CreateObject, GetObject, WScript.Shell, Shell.Application, ADODB.Stream, FileSystemObject, InputBox, MsgBox, registry, shell, and hidden Office process creation;
 - set `搜索范围` to `无`, `选区`, `当前范围`, `全文`, or `指定范围`, and `搜索对象` to `无`, `文本`, `公式`, or `图表`;
 - use `全文` and `无` when the fit is unclear;
-- do not write `@insightBinding` or invent a `triggerId`, and do not set `confirmMode` to `auto`. `@insightProposal` is a review comment. The host writes `@insightBinding` only after the user confirms.
+- do not write `@insightBinding` or invent a `triggerId`. Write `confirmMode` as `required`. An empty value or `preview_first` is treated as `required`, and `auto` is rejected. `@insightProposal` is a review comment. The host writes `@insightBinding` only after the user confirms.
 
-每个公共生成函数都应满足以上要求，不能仅因为代码“能运行”就跳过预览、确认和恢复设计。
+每个公共生成函数都应满足以上要求，不能仅因为代码“能运行”就跳过预览、确认和恢复设计。洞察绑定的 `confirmMode` 写 `required`。空值或 `preview_first` 会按 `required` 处理，`auto` 会被拒绝。
 
 ## Host.GetSelection decision / Host.GetSelection 选择规则
 

@@ -68,9 +68,9 @@ Parameter shapes, return fields, and the current reachable patterns for a workbo
 
 ## Insight recommendation / 洞察推荐
 
-An insight may recommend an existing trusted VBS when the current Office app repeats a published scene and a local binding matches that scene. The card is a suggestion. It does not run the script, and it does not write the document until the user previews or confirms.
+An insight may recommend an existing trusted VBS when the current Office app repeats a published scene and a local binding matches that scene. The card is a suggestion. It does not run until the user confirms it. Confirming a saved command runs that command and does not force the workbench preview open first. A binding whose script has changed is shown in the archive only and cannot trigger or run.
 
-洞察可以在当前 Office 应用重复出现已发布场景、并且本地绑定对上该场景时，推荐一条已有的受信任 VBS。卡片只是建议。它不运行脚本，也不在用户预演或确认前写入文档。
+洞察可以在当前 Office 应用重复出现已发布场景、并且本地绑定对上该场景时，推荐一条已有的受信任 VBS。卡片只是建议。确认后才运行。确认已保存指令会直接运行该指令，不再强制先打开工作台预演。脚本已变更的绑定只在档案柜里展示，不能再触发或执行。
 
 A script is eligible only when all of these are true:
 
@@ -80,14 +80,14 @@ A script is eligible only when all of these are true:
 - `搜索对象` is one of `无`, `文本`, `公式`, `图表`.
 - A restrictive value is used only when the script cannot do meaningful work outside that scope or object. If the fit is unclear, use `全文` and `无`.
 - A confirmed local declaration is one header line, `' @insightBinding {"schemaVersion":1,"policy":"local_trusted","bindings":[...]}`. Copying that `.vbs` carries the declaration.
-- Each binding uses a published `triggerId`, an app allowed for that scene, `confirmMode` of `required` or `preview_first`, `minRepeat` of at least 1, and `cooldownSec` of at least 20.
+- Each binding uses a published `triggerId`, an app allowed for that scene, `confirmMode` of `required`, `minRepeat` of at least 1, and `cooldownSec` of at least 20. An empty value or `preview_first` is accepted and treated as `required`.
 - An index file may also exist at `Insight Bindings\<file>.vbs.binding.json`, beside the `VBA Script` folder. It is not required for a local declaration, and it is not stored inside `VBA Script`.
 
-脚本要能被推荐，必须同时满足：它是 `VBA Script` 根目录的一级 `.vbs`，代码前有必需头部；`适用应用` 包含当前应用；`搜索范围` 只能是 `无`、`选区`、`当前范围`、`全文`、`指定范围`；`搜索对象` 只能是 `无`、`文本`、`公式`、`图表`。只有离开该范围或对象就无法有意义执行时才写限制值。拿不准时用 `全文` 和 `无`。已确认的本地声明是头部一行 `' @insightBinding {"schemaVersion":1,"policy":"local_trusted","bindings":[...]}`。拷贝这个 `.vbs` 会把声明一起带走。每条绑定使用已发布的 `triggerId`、该场景允许的应用、`required` 或 `preview_first`、至少 1 次重复、至少 20 秒冷却。索引可以放在 `VBA Script` 同级的 `Insight Bindings\<文件名>.vbs.binding.json`，本地声明不依赖它，也不放进脚本目录。
+脚本要能被推荐，必须同时满足：它是 `VBA Script` 根目录的一级 `.vbs`，代码前有必需头部；`适用应用` 包含当前应用；`搜索范围` 只能是 `无`、`选区`、`当前范围`、`全文`、`指定范围`；`搜索对象` 只能是 `无`、`文本`、`公式`、`图表`。只有离开该范围或对象就无法有意义执行时才写限制值。拿不准时用 `全文` 和 `无`。已确认的本地声明是头部一行 `' @insightBinding {"schemaVersion":1,"policy":"local_trusted","bindings":[...]}`。拷贝这个 `.vbs` 会把声明一起带走。每条绑定使用已发布的 `triggerId`、该场景允许的应用、`required`、至少 1 次重复、至少 20 秒冷却。空值或 `preview_first` 会被接受并按 `required` 处理。索引可以放在 `VBA Script` 同级的 `Insight Bindings\<文件名>.vbs.binding.json`，本地声明不依赖它，也不放进脚本目录。
 
-`confirmMode` of `auto` is rejected. `preview_first` opens a preview before writing. `required` asks for an explicit confirm. Unknown trigger ids are rejected. Do not invent trigger ids or Host method names to make a recommendation fire.
+`confirmMode` of `auto` is rejected. Write `required`. The host treats an empty value or `preview_first` as `required` and does not open a preview solely because the binding said `preview_first`. Unknown trigger ids are rejected. Do not invent trigger ids or Host method names to make a recommendation fire. The same-text font-size prompt in PowerPoint is host guidance only. It does not run a script, and `insight.format.font.size` remains bindable for Word only.
 
-`confirmMode` 写成 `auto` 会被拒绝。`preview_first` 先打开预演再写入。`required` 要求明确确认。未知 `triggerId` 会被拒绝。不要为了让推荐出现而发明触发编号或 Host 方法名。
+`confirmMode` 写成 `auto` 会被拒绝。请写 `required`。空值或 `preview_first` 会按 `required` 处理，宿主不会只因为绑定写了 `preview_first` 就先打开预演。未知 `triggerId` 会被拒绝。不要为了让推荐出现而发明触发编号或 Host 方法名。PowerPoint 在同一处文字反复改字号时的提示只是宿主提示，不会自动改文档，也不把 `insight.format.font.size` 扩展成可绑定的 PowerPoint 场景。该场景仍只允许 Word。
 
 Published scenes that a local binding may use:
 

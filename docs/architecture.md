@@ -37,9 +37,9 @@ The script registry, trust checks, dispatcher, and rollback rules remain product
 
 ## Insight recommendation / 洞察推荐
 
-A repeated published scene may recommend a saved VBS when the script header contains a confirmed `@insightBinding`. `@insightProposal` is only a review comment. Matching does not add a Host method, and it does not write until preview or an explicit confirm. The author rules are in [VBS](vbs.md).
+A repeated published scene may recommend a saved VBS when the script header contains a confirmed `@insightBinding`. `@insightProposal` is only a review comment. Matching does not add a Host method. The card does not run until the user confirms it. Confirming a saved command runs that command and does not force a preview open first. The author rules are in [VBS](vbs.md).
 
-短时间重复的已发布场景可以推荐一条头部带有已确认 `@insightBinding` 的 VBS。`@insightProposal` 只是待审注释。匹配不新增 Host 方法，也不在预演或明确确认前写入。作者规则见 [VBS](vbs.md)。
+短时间重复的已发布场景可以推荐一条头部带有已确认 `@insightBinding` 的 VBS。`@insightProposal` 只是待审注释。匹配不新增 Host 方法。确认已保存指令后直接运行，不再强制先打开预演。作者规则见 [VBS](vbs.md)。
 
 ## Read, preview, write / 读取、预览、写入
 
