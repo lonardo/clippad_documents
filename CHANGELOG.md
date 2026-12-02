@@ -10,6 +10,50 @@ Documentation updates that are not tied to a new installer may land here until t
 
 未绑定新安装包的文档更新可先记在这里，直到下一个签名 Release。
 
+## [1.0.0.1018] - 2026-12-03
+
+Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1018
+
+- Fixed Chinese names turning into garbled text when pinning a command to My Toolbar.
+- Fixed garbled Chinese when the workbench replaces the selection with a translation.
+- Fixed occasional crashes when closing a document, switching windows, or reading the selection.
+- Improved the workbench so insights no longer pop up while it is already open, and the Ribbon Smart Suggestions button shows a dot.
+- Improved Settings so opening it is no longer blocked by secondary loading.
+- Improved the workbench so it follows the current document window.
+- Improved diagnostic logs so a log rolls over after about 10 MB instead of growing without limit.
+- Added recording of Ribbon Bold, Italic, alignment, and font size, plus Excel percent and decimal styles, in operation insights by default.
+- Added a Word prompt when the same action changed several places and one place is still unchanged; it only prompts and does not change the document.
+- Added insight cards split into observation, judgment, and suggestion.
+- Added workbench memory for how far this task has gone, so reopening returns to that step and does not repeat document changes that were already made.
+- Added a workbench explanation, before it changes the document, of how far this run can go.
+- Known issue: repeating Italic or Excel Percent Style with F4 may not be recorded.
+
+- 修复钉到我的工具栏时中文名称变成乱码的问题。
+- 修复工作台把翻译结果替换进选区时中文乱码的问题。
+- 修复关闭文档、切换窗口或读取选区时偶发崩溃的问题。
+- 优化工作台已经打开时不再弹出洞察，功能区「智能建议」显示圆点。
+- 优化设置页打开时不再被次要加载挡住。
+- 优化工作台跟着当前文档窗口。
+- 优化诊断日志超过约 10 MB 后自动换新，避免一直变大。
+- 新增功能区上的加粗、斜体、对齐、字号，以及 Excel 的百分比和小数位样式，默认会被操作洞察记下来。
+- 新增 Word 里同一组操作改了多处、还有一处没改到时的提示，只提示，不自动改文档。
+- 新增洞察卡片分成观察、判断和建议。
+- 新增工作台记住这次任务做到哪一步，重新打开回到原步骤，不会把已经做过的修改再做一遍。
+- 新增工作台在改文档之前先说明这次能做到哪一步。
+- 已知问题：用 F4 重复斜体或 Excel 百分比样式时，这次操作可能不会被洞察记下来。
+
+### Compatibility / 兼容性
+
+- Windows: desktop Windows with Office 2010 or later, including Microsoft 365 desktop.
+- Office: Word, Excel, PowerPoint.
+- 32/64-bit: both, matching the installed Office bitness.
+
+### Assets / 发布资产
+
+- OfficeAddinSetup.exe
+- SHA256: af863d2767ae492a869d976e0cc14eece773d0e67d15c24fc7f433495474a042
+- Signature: Valid (Ningbo Wang)
+
 ## [1.0.0.1017] - 2026-11-12
 
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1017
