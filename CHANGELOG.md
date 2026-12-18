@@ -12,10 +12,6 @@ Documentation updates that are not tied to a new installer may land here until t
 
 ## [1.0.0.1019] - 2026-12-18
 
-Pre-release. The formal auto-upgrade channel remains 1.0.0.1018. This build is not installed automatically from that channel.
-
-预发布。正式自动升级通道仍是 1.0.0.1018，这次不会从该通道自动安装。
-
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1019
 
 - Added the ability, in the Word workbench, to select body text, pick Heading 1 through 9, review the range that will change, and then confirm and apply that heading to those paragraphs.
