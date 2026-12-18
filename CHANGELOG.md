@@ -15,12 +15,14 @@ Documentation updates that are not tied to a new installer may land here until t
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1019
 
 - Added Word heading cleanup in the workbench: select text, pick Heading 1 to 9, confirm the paragraphs, apply once, and undo once in Word. The same task remembers it; you can view the source, change it, or clear it. Continue organizing headings opens this task and does not edit the document. A changed or restored selection uses the current text. Another document does not inherit it.
+- Fixed background crash records missing the fault location.
 - Fixed Word freezing for several seconds while the workbench read the command catalog.
 - Improved long sessions and the session list: recent items show first, and older ones open on demand.
 - Fixed English UI still showing Chinese for search types, the Ribbon insight button, generation progress, and command-editor insight options.
 - Fixed reopening the workbench overwriting the saved session before the read finishes.
 
 - 新增在 Word 工作台整理标题：选中正文，选择标题 1 到 9，看清将要改的段落，确认后一次应用，并用 Word 自己的撤销一次收回。同一次任务会记住已确认的标题，可以查看来源、改选或清除；点「继续整理标题」会进入这次任务，不会直接改文档。选区变了或恢复旧会话后，按当前选区确认，不会套到旧范围。另一份文档不会沿用这份已确认的标题。
+- 修复后台崩溃时记录不到出错位置的问题。
 - 修复打开工作台时读取指令目录把 Word 卡住数秒的问题。
 - 优化较长的会话和会话列表，先显示最近的一段，更早的消息和其余会话按需展开。
 - 修复英文界面里搜索类型、功能区洞察按钮、生成进度和指令编辑里的洞察选项仍显示中文的问题。
