@@ -14,25 +14,17 @@ Documentation updates that are not tied to a new installer may land here until t
 
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1019
 
-- Added the ability, in the Word workbench, to select body text, pick Heading 1 through 9, review the range that will change, and then confirm and apply that heading to those paragraphs.
-- Added one Word Undo that takes back that heading change after it is confirmed and applied.
-- Added a live refresh of the confirmation range when the selection changes, and blocked applying a style to an old range when no text is selected.
-- Added changing a confirmed heading to another heading, or clearing that preference; this updates only the remembered choice and does not edit the document.
-- Fixed restored workbench sessions still submitting the old selection and having the confirmation rejected.
-- Fixed opening the workbench freezing Word for several seconds while it read the command catalog.
-- Fixed English UI still showing Chinese for search types, the Ribbon insight button, generation progress, and insight options in the command editor.
-- Improved reopening the workbench so it returns to this task's saved step and does not overwrite that saved session before the read finishes.
-- Known limit: a cold open of the workbench can still be slower than the target, and save-then-multi-step undo plus close ownership across multiple documents is not fully closed in this build.
+- Added Word heading cleanup in the workbench: select text, pick Heading 1 to 9, confirm the paragraphs, apply once, and undo once in Word. The same task remembers it; you can view the source, change it, or clear it. Continue organizing headings opens this task and does not edit the document. A changed or restored selection uses the current text. Another document does not inherit it.
+- Fixed Word freezing for several seconds while the workbench read the command catalog.
+- Improved long sessions and the session list: recent items show first, and older ones open on demand.
+- Fixed English UI still showing Chinese for search types, the Ribbon insight button, generation progress, and command-editor insight options.
+- Fixed reopening the workbench overwriting the saved session before the read finishes.
 
-- 新增在 Word 工作台里选中正文后，选择标题 1 到 9，查看将要修改的范围，再确认并应用到这些段落。
-- 新增确认应用后，可以用 Word 自己的撤销一次收回这次标题修改。
-- 新增选区变化时，确认范围跟着更新；没有选中文字时，不能把样式应用到旧范围。
-- 新增把已确认的标题改成其他标题，或清除这次偏好；只改记住的选择，不改正文。
-- 修复恢复旧的工作台会话后，仍提交当时选区、导致确认被拒绝的问题。
+- 新增在 Word 工作台整理标题：选中正文，选择标题 1 到 9，看清将要改的段落，确认后一次应用，并用 Word 自己的撤销一次收回。同一次任务会记住已确认的标题，可以查看来源、改选或清除；点「继续整理标题」会进入这次任务，不会直接改文档。选区变了或恢复旧会话后，按当前选区确认，不会套到旧范围。另一份文档不会沿用这份已确认的标题。
 - 修复打开工作台时读取指令目录把 Word 卡住数秒的问题。
+- 优化较长的会话和会话列表，先显示最近的一段，更早的消息和其余会话按需展开。
 - 修复英文界面里搜索类型、功能区洞察按钮、生成进度和指令编辑里的洞察选项仍显示中文的问题。
-- 优化工作台重新打开时回到这次任务原来的步骤，不会在读取完成前覆盖已保存的会话。
-- 已知限制：工作台冷打开仍可能偏慢；保存后再连续撤销，以及同时打开多份文档时的撤销归属，这次还没有完全收口。
+- 修复重新打开工作台时，在读取完成前覆盖已保存会话的问题。
 
 ### Compatibility / 兼容性
 
