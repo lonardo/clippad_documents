@@ -1,12 +1,13 @@
 # OfficeAddin
 
-OfficeAddin 是面向 Windows 桌面版 Word、Excel 和 PowerPoint 的独立 COM 插件。核心是用大模型把重复操作写成可预演、可保存的 Host-first VBS 指令，再从功能区搜索、工具栏、指令工厂或 AI 工作台跑起来。产品仍在维护，当前公开客户端为 1.0.0.1018（2026-12-03）。
+OfficeAddin 是面向 Windows 桌面版 Word、Excel 和 PowerPoint 的独立 COM 插件。核心是用大模型把重复操作写成可预演、可保存的 Host-first VBS 指令，再从功能区搜索、工具栏、指令工厂或 AI 工作台跑起来。产品仍在维护。正式自动升级通道的当前公开客户端为 1.0.0.1018（2026-12-03）。1.0.0.1019 已作为 GitHub 预发布签名包提供，不会从正式自动升级通道自动安装。
 
-OfficeAddin is an independent Windows desktop COM add-in for Word, Excel, and PowerPoint. The core loop is: generate Host-first VBS commands with an LLM, preview them, save them, and run them from Ribbon search, the toolbar, Command Factory, or the AI workbench. The product is actively maintained. The current public client is 1.0.0.1018 (2026-12-03).
+OfficeAddin is an independent Windows desktop COM add-in for Word, Excel, and PowerPoint. The core loop is: generate Host-first VBS commands with an LLM, preview them, save them, and run them from Ribbon search, the toolbar, Command Factory, or the AI workbench. The product is actively maintained. The current public client on the formal auto-upgrade channel is 1.0.0.1018 (2026-12-03). 1.0.0.1019 is available as a GitHub pre-release signed package and is not installed automatically from that channel.
 
 ## Quick links / 快速入口
 
 - Latest Release / 最新版本: https://github.com/lonardo/clippad_documents/releases/latest
+- Pre-release / 预发布: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1019
 - Install / 安装: docs/install.md
 - Usage / 使用: docs/usage.md
 - UI guide / 带图界面指引: docs/ui-guide.md
@@ -22,6 +23,7 @@ OfficeAddin is an independent Windows desktop COM add-in for Word, Excel, and Po
 - Security / 安全: SECURITY.md
 - Support / 支持: SUPPORT.md
 - Current public client / 当前公开客户端: 1.0.0.1018 (2026-12-03)
+- GitHub pre-release / GitHub 预发布: 1.0.0.1019 (2026-12-18)
 - 1008 service update (historical) / 1008 服务更新（历史）: docs/service-update-20260817.md
 
 ## Supported scope / 支持范围
