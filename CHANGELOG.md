@@ -10,6 +10,40 @@ Documentation updates that are not tied to a new installer may land here until t
 
 未绑定新安装包的文档更新可先记在这里，直到下一个签名 Release。
 
+## [1.0.0.1020] - 2026-12-30
+
+Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1020
+
+- Fixed Ctrl+N and Ctrl+O opening a browser window or file dialog while the workbench has focus. Copy still works.
+- Fixed Word workbench sessions staying on another document or answering for it after you switch documents.
+- Fixed the workbench opening before its page is ready, and focus being pulled away when you click in the Word document.
+- Improved the About page, installer, and add-in registration name to Office AI Assistant, with the Chinese name Office 办公助手. The ribbon label remains AI Assistant.
+- Improved the product icon so the installer, add-in, and helper use the rounded logo.
+- Added workbench input history so the Up and Down arrows recall recent entries.
+- Added Excel intent confirmation in the workbench that records the choice and does not change cells.
+- Added previews for Excel percent and thousands formats, and for selections that appear later.
+
+- 修复工作台获得焦点时按下 Ctrl+N 或 Ctrl+O 会打开浏览器窗口或文件对话框的问题，复制快捷键保持可用。
+- 修复在 Word 里切换文档后，工作台仍停留在另一篇文档或继续回复那篇文档的问题。
+- 修复工作台再次打开时页面尚未准备好就显示，以及在 Word 中点击正文时焦点被拉走的问题。
+- 优化关于页、安装程序和加载项登记名称，中文显示为 Office 办公助手，英文显示为 Office AI Assistant，功能区名称仍为 AI Assistant。
+- 优化产品图标，安装包、加载项和辅助程序改用圆角标志。
+- 新增工作台输入历史，可用上箭头和下箭头回看最近输入。
+- 新增在工作台确认 Excel 意图时只记录选择、不修改单元格。
+- 新增 Excel 百分比和千分位等数字格式预览，以及较晚出现的选区预览。
+
+### Compatibility / 兼容性
+
+- Windows: desktop Windows with Office 2010 or later, including Microsoft 365 desktop.
+- Office: Word, Excel, PowerPoint.
+- 32/64-bit: both, matching the installed Office bitness.
+
+### Assets / 发布资产
+
+- OfficeAddinSetup.exe
+- SHA256: 282fc6d000a93825c8b79df001df2120712cb7afcc7a79cc1ffb72f138895096
+- Signature: Valid (Ningbo Wang)
+
 ## [1.0.0.1019] - 2026-12-18
 
 Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag/1.0.0.1019
