@@ -1,6 +1,6 @@
 # Product Overview / 产品介绍
 
-Updated / 更新日期: 2026-12-18. Current public client / 当前公开客户端: 1.0.0.1019 (2026-12-18).
+Updated / 更新日期: 2026-12-30. Current public client / 当前公开客户端: 1.0.0.1020 (2026-12-30).
 
 ## What OfficeAddin is / OfficeAddin 是什么
 
