@@ -41,7 +41,7 @@ Public GitHub Release: https://github.com/lonardo/clippad_documents/releases/tag
 ### Assets / 发布资产
 
 - OfficeAddinSetup.exe
-- SHA256: 282fc6d000a93825c8b79df001df2120712cb7afcc7a79cc1ffb72f138895096
+- SHA256: 0be59210600409638d2a0abe9a41a410bee52e2db2a903c7f0a5637d9c2bec66
 - Signature: Valid (Ningbo Wang)
 
 ## [1.0.0.1019] - 2026-12-18
